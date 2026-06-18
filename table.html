@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<body>
+    <!-- i used basics css for this  -->
+    <style>
+    body{
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    table{
+        width: 70%;
+        margin: 20px auto;
+        border-collapse: collapse;
+    }
+
+    th, td{
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+
+    th{
+        background-color: #f2f2f2;
+    }
+
+    tr:nth-child(even){
+        background-color: #f9f9f9;
+    }
+
+    tr:hover{
+        background-color: #e6e6e6;
+    }
+</style>
+    <table>
+        <thead>
+            <h1>This is table of employee</h1>
+    <tr>
+        <th>name</th>
+        <th>position</th>
+        <th>salary </th>
+    </tr>
+    <tr>
+        </thead>
+        <td>
+            Rohan
+        </td>
+        <td>ai enigneer</td>
+        <td>1000$</td>
+
+    </tr>
+    <tbody>
+    <tr>
+         <td>
+            sohan
+        </td>
+        <td>ml enigneer</td>
+        <td>10000$</td>
+
+    </tr>
+    <tr>
+        <td>
+            sohan
+        </td>
+        <td>ml enigneer</td>
+        <td>10000$</td>
+    </tr>
+</tbody>
+    </table>
+    
+</body>
+</html>
